@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MORE XA13® | أكثر من صيدلي 13 - النشرة التفاعلية</title>
+
+    <!-- وسوم المعاينة لمنصة X -->
+    <meta property="og:title" content="MORE XA13® | أكثر من صيدلي 13">
+    <meta property="og:description" content="نشرة معلومات المشاركة المهنية - استكشف تركيبة MORE XA13® وحدد جرعتك الإضافية في MTP13.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- خطوط مساندة للإنجليزية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* خطوط الهوية المرفوعة في المستودع */
+        @font-face {
+            font-family: 'TheYearofTheCamel';
+            src: url('TheYearofTheCamel-Regular.otf') format('opentype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'TheYearofTheCamel';
+            src: url('TheYearofTheCamel-Medium1 (1).woff2') format('woff2'), url('TheYearofTheCamel-Medium.otf') format('opentype');
+            font-weight: 500;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'TheYearofTheCamel';
+            src: url('TheYearofTheCamel-Boldd.woff2') format('woff2'), url('TheYearofTheCamel-Bold.otf') format('opentype');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'ThmanyahSans';
+            src: url('thmanyah-sans/woff2/thmanyah-sans-Light.woff2') format('woff2'), url('thmanyah-sans-Light.woff2') format('woff2');
+            font-weight: 300;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'ThmanyahSans';
+            src: url('thmanyah-sans/woff2/thmanyah-sans-Regular.woff2') format('woff2'), url('thmanyah-sans-Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'ThmanyahSans';
+            src: url('thmanyah-sans/woff2/thmanyah-sans-Medium.woff2') format('woff2'), url('thmanyah-sans-Medium.woff2') format('woff2');
+            font-weight: 500;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'ThmanyahSans';
+            src: url('thmanyah-sans/woff2/thmanyah-sans-Bold.woff2') format('woff2'), url('thmanyah-sans-Bold.woff2') format('woff2');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        :root {
+            --font-display-ar: 'TheYearofTheCamel', sans-serif;
+            --font-body-ar: 'ThmanyahSans', sans-serif;
+            --font-serif-en: 'Playfair Display', serif;
+            --font-sans-en: 'Inter', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body-ar);
+            background-color: #01676f;
+            color: #f4f4f5;
+            overflow-x: hidden;
+            background-image: linear-gradient(90deg, #01676f 0%, #13281f 100%);
+            background-attachment: fixed;
+        }
+
+        .font-camel {
+            font-family: var(--font-display-ar);
+        }
+
+        .font-serif-en {
+            font-family: var(--font-serif-en);
+        }
+
+        .font-sans-en {
+            font-family: var(--font-sans-en);
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+            50% { transform: translateY(-10px) rotate(1deg); }
+        }
+
+        @keyframes floatVial {
+            0%, 100% { transform: translateY(0px) rotate(4deg); }
+            50% { transform: translateY(-14px) rotate(1deg); }
+        }
+
+        .animate-float-leaflet {
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+
+        .animate-float-vial {
+            animation: floatVial 5.2s ease-in-out infinite;
+        }
+
+        .medical-paper {
+            background: linear-gradient(145deg, #ffffff 0%, #f1f2f4 100%);
+            color: #111113;
+            box-shadow:
+                0 25px 60px -15px rgba(0, 0, 0, 0.85),
+                0 0 1px 1px rgba(255, 255, 255, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9);
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+            transform-style: preserve-3d;
+        }
+
+        .fold-crease-v {
+            background: linear-gradient(90deg, rgba(0,0,0,0.06) 0%, rgba(255,255,255,0.6) 50%, rgba(0,0,0,0.04) 100%);
+        }
+
+        .fold-crease-h {
+            background: linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(255,255,255,0.5) 50%, rgba(0,0,0,0.04) 100%);
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #011E20; }
+        ::-webkit-scrollbar-thumb { background: #C4AF92; border-radius: 9999px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-white selection:text-black">
+
+    <!-- الهيدر العلوي -->
+    <header class="w-full border-b border-white/10 bg-[#011E20]/70 backdrop-blur-md sticky top-0 z-40">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="الشعار أبيض.png" alt="أكثر من صيدلي 13" class="h-12 sm:h-14 w-auto object-contain">
+                <span class="hidden sm:inline-block text-xs text-[#C4AF92]">
+                    نشرة معلومات تفاعلية
+                </span>
+            </div>
+
+            <div class="text-left">
+                <h1 class="font-camel text-base sm:text-lg font-bold tracking-tight text-white">
+                    أكثر من صيــــــدلـ١٣ـي
+                </h1>
+                <p class="text-[11px] sm:text-xs text-[#E3D6BF]/80">
+                    رؤية تُلهِم.. وصناعة تُبنى
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="flex-grow max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-14">
+
+        <!-- القسم الأول: العرض التفاعلي العائم للفيال والنشرة -->
+        <section class="relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- النص التعريفي -->
+                <div class="lg:col-span-5 space-y-5 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs text-[#E3D6BF]">
+                        <span class="w-2 h-2 rounded-full bg-[#C4AF92]"></span>
+                        <span>تركيبة المشاركة المهنية النشطة</span>
+                    </div>
+
+                    <h2 class="font-camel text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white">
+                        جرعتك من الشغف <br>
+                        <span class="text-[#C4AF92]">والابتكار الصيدلاني</span>
+                    </h2>
+
+                    <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+                        حرّك البطاقة أو اضغط على أقسام نشرة <span class="font-sans-en font-semibold text-white">MORE XA13®</span> لاستكشاف التركيبة، طريقة الإعطاء، والآثار الجانبية المتوقعة خلال الفعالية.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+                        <a href="#leaflet-sections" class="px-5 py-3 rounded-xl bg-white text-black font-semibold text-sm hover:bg-zinc-200 transition shadow-lg">
+                            اقرأ النشرة الطبية ↓
+                        </a>
+                        <a href="#dose-generator" class="px-5 py-3 rounded-xl bg-white/10 text-white font-medium text-sm border border-white/15 hover:bg-white/15 transition">
+                            صمّم بطاقة جرعتك 💉
+                        </a>
+                    </div>
+                </div>
+
+                <!-- المسرح التفاعلي ثلاثي الأبعاد: الفيال + غلاف النشرة -->
+                <div class="lg:col-span-7 flex items-center justify-center py-4">
+                    <div id="tilt-stage" class="relative w-full max-w-md sm:max-w-lg flex items-center justify-center select-none cursor-grab active:cursor-grabbing">
+                        <div id="interactive-leaflet" class="medical-paper animate-float-leaflet w-full rounded-2xl p-6 sm:p-8 relative overflow-hidden border border-zinc-300">
+                            <div class="fold-crease-h h-[2px] w-full absolute top-1/2 left-0 pointer-events-none"></div>
+                            <div class="fold-crease-v w-[2px] h-full absolute top-0 left-1/3 pointer-events-none hidden sm:block"></div>
+
+                            <div class="flex items-start justify-between gap-4 relative z-10">
+                                <!-- تفاصيل النشرة -->
+                                <div class="space-y-3 text-right flex-1">
+                                    <div class="border-b border-zinc-300 pb-3">
+                                        <p class="font-serif-en text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900" dir="ltr">
+                                            MORE XA13<sup class="text-sm">®</sup>
+                                        </p>
+                                        <p class="font-sans-en text-xs sm:text-sm font-medium text-zinc-600 mt-0.5" dir="ltr">
+                                            Professional Engagement
+                                        </p>
+                                        <p class="font-sans-en text-[11px] font-bold tracking-wider uppercase text-zinc-800 mt-2" dir="ltr">
+                                            PATIENT INFORMATION LEAFLET
+                                        </p>
+                                    </div>
+
+                                    <div class="space-y-1">
+                                        <p class="font-camel text-xs sm:text-sm font-bold text-zinc-900">
+                                            نشرة معلومات المريض
+                                        </p>
+                                        <p class="text-xs text-zinc-600 leading-relaxed">
+                                            اقرأ هذه النشرة بالكامل بعناية قبل المشاركة في الفعالية!
+                                        </p>
+                                    </div>
+
+                                    <div class="pt-2 flex flex-wrap gap-2">
+                                        <span class="inline-block text-[11px] font-sans-en font-semibold bg-zinc-900 text-white px-2.5 py-1 rounded-md">
+                                            IV Infusion
+                                        </span>
+                                        <span class="inline-block text-[11px] font-sans-en font-medium bg-zinc-200 text-zinc-800 px-2.5 py-1 rounded-md">
+                                            Edition 13
+                                        </span>
+                                    </div>
+
+                                    <p class="text-[10px] font-sans-en text-zinc-500 pt-1" dir="ltr">
+                                        Manufactured by: More Than a Pharmacist
+                                    </p>
+                                </div>
+
+                                <!-- قارورة الحقن (Vial) -->
+                                <div class="animate-float-vial shrink-0 flex flex-col items-center">
+                                    <svg class="w-24 sm:w-28 h-auto drop-shadow-2xl" viewBox="0 0 140 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="MORE XA13 IV Infusion Vial">
+                                        <defs>
+                                            <linearGradient id="metalCap" x1="25" y1="10" x2="115" y2="10" gradientUnits="userSpaceOnUse">
+                                                <stop offset="0%" stop-color="#9CA3AF"/>
+                                                <stop offset="25%" stop-color="#F3F4F6"/>
+                                                <stop offset="50%" stop-color="#6B7280"/>
+                                                <stop offset="80%" stop-color="#E5E7EB"/>
+                                                <stop offset="100%" stop-color="#4B5563"/>
+                                            </linearGradient>
+                                            <linearGradient id="glassBody" x1="15" y1="60" x2="125" y2="60" gradientUnits="userSpaceOnUse">
+                                                <stop offset="0%" stop-color="#E5E7EB" stop-opacity="0.9"/>
+                                                <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+                                                <stop offset="50%" stop-color="#D1D5DB" stop-opacity="0.45"/>
+                                                <stop offset="85%" stop-color="#F9FAFB" stop-opacity="0.9"/>
+                                                <stop offset="100%" stop-color="#9CA3AF" stop-opacity="0.85"/>
+                                            </linearGradient>
+                                        </defs>
+
+                                        <rect x="34" y="8" width="72" height="10" rx="4" fill="url(#metalCap)" stroke="#374151" stroke-width="1"/>
+                                        <rect x="30" y="18" width="80" height="24" rx="4" fill="url(#metalCap)" stroke="#4B5563" stroke-width="1.2"/>
+                                        <line x1="30" y1="30" x2="110" y2="30" stroke="#4B5563" stroke-width="0.8" stroke-dasharray="3 2"/>
+
+                                        <path d="M38 42H102V54C102 58 122 64 122 76V214C122 224 114 232 104 232H36C26 232 18 224 18 214V76C18 64 38 58 38 54V42Z" fill="url(#glassBody)" stroke="#9CA3AF" stroke-width="1.5"/>
+                                        <path d="M22 125H118V212C118 220 111 227 103 227H37C29 227 22 220 22 212V125Z" fill="#E5E7EB" fill-opacity="0.35"/>
+
+                                        <rect x="21" y="82" width="98" height="122" rx="4" fill="#111113"/>
+                                        <circle cx="70" cy="95" r="2" fill="#A1A1AA"/>
+                                        <circle cx="62" cy="97" r="1.5" fill="#71717A"/>
+                                        <circle cx="78" cy="97" r="1.5" fill="#71717A"/>
+
+                                        <text x="70" y="114" text-anchor="middle" fill="#FFFFFF" font-family="Playfair Display, serif" font-size="11.5" font-weight="bold">MORE XA13®</text>
+                                        <text x="70" y="126" text-anchor="middle" fill="#D4D4D8" font-family="Inter, sans-serif" font-size="6.5" letter-spacing="1.2">INJECTION</text>
+
+                                        <rect x="36" y="133" width="68" height="14" rx="7" stroke="#FFFFFF" stroke-width="0.9" fill="#18181B"/>
+                                        <text x="70" y="142.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="7" font-weight="600">IV Infusion</text>
+
+                                        <text x="70" y="161" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="6">For Professional</text>
+                                        <text x="70" y="169" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="6">Development</text>
+
+                                        <rect x="38" y="182" width="64" height="11" rx="5.5" stroke="#71717A" stroke-width="0.8"/>
+                                        <text x="70" y="189.5" text-anchor="middle" fill="#E4E4E7" font-family="Inter, sans-serif" font-size="5.5">Single Administration</text>
+
+                                        <rect x="26" y="74" width="5" height="145" rx="2.5" fill="#FFFFFF" fill-opacity="0.35"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="mt-5 pt-3 border-t border-zinc-300/80 flex items-center justify-between text-[11px] text-zinc-500">
+                                <span>حرّك المؤشر أو المس البطاقة للإمالة</span>
+                                <span class="font-sans-en font-semibold text-zinc-700">MTP13 • LEAFLET</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- القسم الثاني: نشرة معلومات المريض التفاعلية (I - IV) -->
+        <section id="leaflet-sections" class="space-y-6 pt-4">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/15 pb-4">
+                <div>
+                    <span class="text-xs font-sans-en uppercase tracking-widest text-[#C4AF92]">Interactive Patient Leaflet</span>
+                    <h3 class="font-camel text-2xl sm:text-3xl font-bold text-white mt-1">
+                        محتويات النشرة الطبية
+                    </h3>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button type="button" id="expand-all-btn" class="text-xs px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/15 text-zinc-100 border border-white/15 transition">
+                        فتح جميع الأقسام
+                    </button>
+                    <button type="button" id="collapse-all-btn" class="text-xs px-3.5 py-2 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-300 border border-white/10 transition">
+                        طيّ الأقسام
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- القسم I -->
+                <div class="leaflet-card rounded-2xl bg-[#011E20]/80 border border-white/15 overflow-hidden transition-all duration-300 hover:border-[#C4AF92]/50">
+                    <button type="button" class="accordion-trigger w-full p-5 sm:p-6 text-right flex items-center justify-between gap-4" aria-expanded="true">
+                        <div class="flex items-center gap-3.5">
+                            <span class="font-serif-en text-xl font-bold w-10 h-10 rounded-xl bg-white text-black flex items-center justify-center shrink-0">
+                                I.
+                            </span>
+                            <div>
+                                <h4 class="font-camel text-base sm:text-lg font-bold text-white">
+                                    ما هو <span class="font-sans-en" dir="ltr">MORE XA13®</span> وفيما يُستخدم؟
+                                </h4>
+                                <p class="text-xs text-[#C4AF92] mt-0.5">التعريف والدواعي العلاجية</p>
+                            </div>
+                        </div>
+                        <span class="chevron text-[#C4AF92] transition-transform duration-300 rotate-180">▼</span>
+                    </button>
+
+                    <div class="accordion-content px-5 sm:px-6 pb-6 pt-1 space-y-4 text-sm text-zinc-200 leading-relaxed border-t border-white/10">
+                        <p>
+                            <strong class="text-white font-sans-en" dir="ltr">MORE XA13®</strong> هو تركيبة مخصصة للمشاركة المهنية، صُممت لتوسيع الآفاق وتحفيز الفضول المهني واستكشاف المشهد المتطور لعالم الصيدلة.
+                        </p>
+                        <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                            <p class="font-bold text-white text-xs sm:text-sm mb-1.5">الدواعي العلاجية:</p>
+                            <p class="text-zinc-200 text-xs sm:text-sm">
+                                استكشاف الفرص المهنية والابتكار الصيدلاني، وتعزيز آفاق الممارسة والتعاون المهني.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- القسم II -->
+                <div class="leaflet-card rounded-2xl bg-[#011E20]/80 border border-white/15 overflow-hidden transition-all duration-300 hover:border-[#C4AF92]/50">
+                    <button type="button" class="accordion-trigger w-full p-5 sm:p-6 text-right flex items-center justify-between gap-4" aria-expanded="true">
+                        <div class="flex items-center gap-3.5">
+                            <span class="font-serif-en text-xl font-bold w-10 h-10 rounded-xl bg-white text-black flex items-center justify-center shrink-0">
+                                II.
+                            </span>
+                            <div>
+                                <h4 class="font-camel text-base sm:text-lg font-bold text-white">
+                                    التركيب وآلية العمل
+                                </h4>
+                                <p class="text-xs text-[#C4AF92] mt-0.5">المادة الفعالة والمكونات الداعمة</p>
+                            </div>
+                        </div>
+                        <span class="chevron text-[#C4AF92] transition-transform duration-300 rotate-180">▼</span>
+                    </button>
+
+                    <div class="accordion-content px-5 sm:px-6 pb-6 pt-1 space-y-4 text-sm text-zinc-200 leading-relaxed border-t border-white/10">
+                        <div class="space-y-2.5">
+                            <div>
+                                <span class="text-xs text-[#C4AF92] block">المادة الفعالة:</span>
+                                <span class="inline-block mt-1 px-3 py-1 rounded-lg bg-white text-black font-sans-en font-semibold text-xs sm:text-sm" dir="ltr">
+                                    Professional Engagement
+                                </span>
+                            </div>
+                            <div>
+                                <span class="text-xs text-[#C4AF92] block">المكونات الداعمة:</span>
+                                <div class="flex flex-wrap gap-1.5 mt-1.5" dir="ltr">
+                                    <span class="px-2.5 py-1 rounded-md bg-white/10 text-zinc-100 font-sans-en text-xs">Curiosity</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-white/10 text-zinc-100 font-sans-en text-xs">Knowledge Exchange</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-white/10 text-zinc-100 font-sans-en text-xs">Innovation</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-white/10 text-zinc-100 font-sans-en text-xs">Collaboration & Empowerment</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                            <p class="font-bold text-white text-xs sm:text-sm mb-1.5">كيف يعمل <span class="font-sans-en" dir="ltr">MORE XA13®</span>؟</p>
+                            <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-zinc-200">
+                                <li>تحفيز الفضول المهني.</li>
+                                <li>تعزيز المشاركة والتفاعل المهني.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- القسم III -->
+                <div class="leaflet-card rounded-2xl bg-[#011E20]/80 border border-white/15 overflow-hidden transition-all duration-300 hover:border-[#C4AF92]/50">
+                    <button type="button" class="accordion-trigger w-full p-5 sm:p-6 text-right flex items-center justify-between gap-4" aria-expanded="true">
+                        <div class="flex items-center gap-3.5">
+                            <span class="font-serif-en text-xl font-bold w-10 h-10 rounded-xl bg-white text-black flex items-center justify-center shrink-0">
+                                III.
+                            </span>
+                            <div>
+                                <h4 class="font-camel text-base sm:text-lg font-bold text-white">
+                                    كيف يُعطى <span class="font-sans-en" dir="ltr">MORE XA13®</span>؟
+                                </h4>
+                                <p class="text-xs text-[#C4AF92] mt-0.5">طريقة الإعطاء والجرعات الإضافية</p>
+                            </div>
+                        </div>
+                        <span class="chevron text-[#C4AF92] transition-transform duration-300 rotate-180">▼</span>
+                    </button>
+
+                    <div class="accordion-content px-5 sm:px-6 pb-6 pt-1 space-y-3.5 text-sm text-zinc-200 leading-relaxed border-t border-white/10">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <div class="bg-white/5 p-3 rounded-xl border border-white/10">
+                                <span class="text-[11px] text-[#C4AF92] block">طريقة الإعطاء:</span>
+                                <span class="font-semibold text-white text-xs sm:text-sm">تسريب وريدي مستمر (<span class="font-sans-en">IV Infusion</span>)</span>
+                            </div>
+                            <div class="bg-white/5 p-3 rounded-xl border border-white/10">
+                                <span class="text-[11px] text-[#C4AF92] block">نظام الجرعات:</span>
+                                <span class="font-semibold text-white text-xs sm:text-sm">جرعة واحدة طوال مدة الفعالية</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="font-bold text-white text-xs sm:text-sm mb-2">
+                                الجرعات الإضافية (<span class="font-sans-en">Extra Bolus Doses</span>):
+                            </p>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs sm:text-sm text-zinc-200">
+                                <li class="flex items-center gap-2"><span class="text-[#C4AF92]">•</span> جلسات علمية متخصصة</li>
+                                <li class="flex items-center gap-2"><span class="text-[#C4AF92]">•</span> نقاشات مع الخبراء</li>
+                                <li class="flex items-center gap-2"><span class="text-[#C4AF92]">•</span> أنشطة تفاعلية</li>
+                                <li class="flex items-center gap-2"><span class="text-[#C4AF92]">•</span> معارض مهنية</li>
+                                <li class="flex items-center gap-2 sm:col-span-2"><span class="text-[#C4AF92]">•</span> فرص للتواصل المهني</li>
+                            </ul>
+                        </div>
+
+                        <p class="text-xs bg-white/10 text-zinc-100 p-3 rounded-xl border border-white/15">
+                            <strong>ملاحظة:</strong> يُنصح بالمشاركة الفعّالة طوال الفعالية للحصول على التجربة الكاملة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- القسم IV -->
+                <div class="leaflet-card rounded-2xl bg-[#011E20]/80 border border-white/15 overflow-hidden transition-all duration-300 hover:border-[#C4AF92]/50">
+                    <button type="button" class="accordion-trigger w-full p-5 sm:p-6 text-right flex items-center justify-between gap-4" aria-expanded="true">
+                        <div class="flex items-center gap-3.5">
+                            <span class="font-serif-en text-xl font-bold w-10 h-10 rounded-xl bg-white text-black flex items-center justify-center shrink-0">
+                                IV.
+                            </span>
+                            <div>
+                                <h4 class="font-camel text-base sm:text-lg font-bold text-white">
+                                    الآثار الجانبية المحتملة والتخزين
+                                </h4>
+                                <p class="text-xs text-[#C4AF92] mt-0.5">ما قد تلاحظه بعد الجرعة وشروط الحفظ</p>
+                            </div>
+                        </div>
+                        <span class="chevron text-[#C4AF92] transition-transform duration-300 rotate-180">▼</span>
+                    </button>
+
+                    <div class="accordion-content px-5 sm:px-6 pb-6 pt-1 space-y-4 text-sm text-zinc-200 leading-relaxed border-t border-white/10">
+                        <div class="space-y-2">
+                            <p class="font-bold text-white text-xs sm:text-sm">الآثار الجانبية:</p>
+                            <div class="space-y-2 text-xs sm:text-sm">
+                                <div class="flex items-start gap-2.5 bg-white/5 p-2.5 rounded-lg">
+                                    <span class="px-2 py-0.5 rounded bg-[#C4AF92]/25 text-[#E3D6BF] text-[11px] font-semibold shrink-0">شائعة</span>
+                                    <span>زيادة الحماس والفضول المهني.</span>
+                                </div>
+                                <div class="flex items-start gap-2.5 bg-white/5 p-2.5 rounded-lg">
+                                    <span class="px-2 py-0.5 rounded bg-[#907152]/30 text-[#E3D6BF] text-[11px] font-semibold shrink-0">غير شائعة</span>
+                                    <span>إعادة التفكير المهني وتجاوز الركود التقليدي.</span>
+                                </div>
+                                <div class="flex items-start gap-2.5 bg-white/5 p-2.5 rounded-lg">
+                                    <span class="px-2 py-0.5 rounded bg-[#88658C]/30 text-[#D6BCDB] text-[11px] font-semibold shrink-0">نادرة</span>
+                                    <span>طموح مفرط بلا حدود!</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                            <p class="font-bold text-white text-xs sm:text-sm mb-1">التخزين:</p>
+                            <p class="text-zinc-200 text-xs sm:text-sm">
+                                يُحفظ بعيداً عن الركود المهني والتفكير التقليدي.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- القسم الثالث: مولد بطاقة الوصفة التفاعلية للمشاركة على X -->
+        <section id="dose-generator" class="pt-4">
+            <div class="rounded-3xl bg-[#011E20]/85 border border-white/15 p-6 sm:p-10 shadow-2xl">
+                <div class="max-w-2xl mb-8">
+                    <span class="inline-block text-xs font-sans-en uppercase tracking-widest text-[#C4AF92] mb-1">
+                        Interactive Prescription Card
+                    </span>
+                    <h3 class="font-camel text-2xl sm:text-3xl font-bold text-white">
+                        اختر جرعتك الإضافية وصمّم بطاقتك 💉
+                    </h3>
+                    <p class="text-sm text-zinc-300 mt-2">
+                        حدّد الجرعة اللي تهمك في <strong class="text-white">أكثر من صيدلي 13</strong> والأثر الجانبي المتوقع، ثم انسخ البطاقة أو غرّد بها مباشرة على منصة X.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <!-- خيارات التخصيص -->
+                    <div class="lg:col-span-6 space-y-5">
+                        <!-- الاسم الاختياري -->
+                        <div>
+                            <label for="user-name" class="block text-xs font-semibold text-zinc-200 mb-2">
+                                الاسم أو اللقب المهني (اختياري)
+                            </label>
+                            <input
+                                type="text"
+                                id="user-name"
+                                placeholder="مثال: د. سارة / صيدلي طموح"
+                                class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-white transition"
+                            >
+                        </div>
+
+                        <!-- اختيار الجرعة الإضافية -->
+                        <div>
+                            <label class="block text-xs font-semibold text-zinc-200 mb-2">
+                                الجرعة الإضافية المفضلة (Extra Bolus Dose)
+                            </label>
+                            <div id="bolus-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <button
+                                    type="button"
+                                    data-value="جلسات علمية متخصصة"
+                                    class="bolus-btn text-right px-3.5 py-3 rounded-xl border text-xs sm:text-sm font-medium transition bg-white text-black border-white"
+                                >
+                                    🔬 جلسات علمية متخصصة
+                                </button>
+                                <button
+                                    type="button"
+                                    data-value="نقاشات مع الخبراء"
+                                    class="bolus-btn text-right px-3.5 py-3 rounded-xl border border-white/15 bg-black/40 text-zinc-200 hover:border-white/40 text-xs sm:text-sm font-medium transition"
+                                >
+                                    🎙️ نقاشات مع الخبراء
+                                </button>
+                                <button
+                                    type="button"
+                                    data-value="أنشطة تفاعلية ومعارض مهنية"
+                                    class="bolus-btn text-right px-3.5 py-3 rounded-xl border border-white/15 bg-black/40 text-zinc-200 hover:border-white/40 text-xs sm:text-sm font-medium transition"
+                                >
+                                    ⚡ أنشطة ومعارض مهنية
+                                </button>
+                                <button
+                                    type="button"
+                                    data-value="فرص للتواصل المهني"
+                                    class="bolus-btn text-right px-3.5 py-3 rounded-xl border border-white/15 bg-black/40 text-zinc-200 hover:border-white/40 text-xs sm:text-sm font-medium transition"
+                                >
+                                    🤝 فرص للتواصل المهني
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- اختيار الأثر الجانبي -->
+                        <div>
+                            <label class="block text-xs font-semibold text-zinc-200 mb-2">
+                                الأثر الجانبي المتوقع ظهورُه عليك
+                            </label>
+                            <div id="side-effect-options" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                                <button
+                                    type="button"
+                                    data-value="زيادة الحماس والفضول (شائع)"
+                                    class="effect-btn text-right px-3.5 py-3 rounded-xl border text-xs font-medium transition bg-white text-black border-white"
+                                >
+                                    ✨ زيادة الحماس والفضول
+                                </button>
+                                <button
+                                    type="button"
+                                    data-value="إعادة التفكير المهني (غير شائع)"
+                                    class="effect-btn text-right px-3.5 py-3 rounded-xl border border-white/15 bg-black/40 text-zinc-200 hover:border-white/40 text-xs font-medium transition"
+                                >
+                                    💡 إعادة التفكير المهني
+                                </button>
+                                <button
+                                    type="button"
+                                    data-value="طموح مفرط (نادر)"
+                                    class="effect-btn text-right px-3.5 py-3 rounded-xl border border-white/15 bg-black/40 text-zinc-200 hover:border-white/40 text-xs font-medium transition"
+                                >
+                                    🚀 طموح مفرط
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- معاينة بطاقة الوصفة الطبية + أزرار المشاركة -->
+                    <div class="lg:col-span-6 space-y-4">
+                        <div class="medical-paper rounded-2xl p-6 sm:p-7 border border-zinc-300 relative overflow-hidden">
+                            <div class="flex items-center justify-between border-b border-zinc-300 pb-3 mb-4">
+                                <div>
+                                    <span class="font-serif-en text-xl font-bold text-zinc-900" dir="ltr">MORE XA13®</span>
+                                    <span class="block text-[11px] font-sans-en text-zinc-500" dir="ltr">PERSONALIZED DOSE CARD • MTP13</span>
+                                </div>
+                                <span class="font-serif-en text-2xl font-bold text-zinc-900">Rx</span>
+                            </div>
+
+                            <div class="space-y-3 text-sm">
+                                <div class="flex justify-between items-center py-1 border-b border-dashed border-zinc-300">
+                                    <span class="text-zinc-500 text-xs">المستفيد:</span>
+                                    <span id="preview-name" class="font-bold text-zinc-900">صيدلي مستكشف</span>
+                                </div>
+                                <div class="flex justify-between items-center py-1 border-b border-dashed border-zinc-300">
+                                    <span class="text-zinc-500 text-xs">طريقة الإعطاء:</span>
+                                    <span class="font-sans-en font-semibold text-zinc-800 text-xs" dir="ltr">IV Infusion (Continuous)</span>
+                                </div>
+                                <div class="py-1 border-b border-dashed border-zinc-300">
+                                    <span class="text-zinc-500 text-xs block mb-1">الجرعة الإضافية المختارة:</span>
+                                    <span id="preview-bolus" class="font-bold text-zinc-900">جلسات علمية متخصصة</span>
+                                </div>
+                                <div class="py-1">
+                                    <span class="text-zinc-500 text-xs block mb-1">الأثر الجانبي المتوقع:</span>
+                                    <span id="preview-effect" class="inline-block px-2.5 py-1 rounded-md bg-zinc-900 text-white text-xs font-semibold">
+                                        زيادة الحماس والفضول (شائع)
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="mt-5 pt-3 border-t border-zinc-300 flex items-center justify-between text-[10px] text-zinc-500">
+                                <span>أكثر من صيدلي ١٣ • رؤية تُلهِم وصناعة تُبنى</span>
+                                <span class="font-sans-en" dir="ltr">BATCH #MTP13</span>
+                            </div>
+                        </div>
+
+                        <!-- أزرار التفاعل والمشاركة على X -->
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a
+                                id="tweet-btn"
+                                href="https://x.com/intent/post"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="flex-1 py-3.5 px-5 rounded-xl bg-white text-black font-bold text-sm hover:bg-zinc-200 transition flex items-center justify-center gap-2 shadow-lg"
+                            >
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                                </svg>
+                                <span>غرّد بوصفتك على X</span>
+                            </a>
+
+                            <button
+                                type="button"
+                                id="copy-btn"
+                                class="py-3.5 px-5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm border border-white/15 transition flex items-center justify-center gap-2"
+                            >
+                                <span>📋 نسخ النص</span>
+                            </button>
+                        </div>
+
+                        <!-- رسالة تأكيد النسخ -->
+                        <div
+                            id="copy-toast"
+                            role="status"
+                            aria-live="polite"
+                            class="hidden text-center text-xs text-[#E3D6BF] bg-[#011E20] border border-[#C4AF92]/40 py-2.5 px-4 rounded-xl"
+                        >
+                            تم نسخ نص الوصفة بنجاح! جاهز للصق في تغريدتك على X ✨
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="border-t border-white/10 bg-[#011E20]/70 py-8 mt-12 text-center text-xs text-[#E3D6BF]/75">
+        <div class="max-w-5xl mx-auto px-4 space-y-2">
+            <p class="font-camel text-white font-semibold">أكثر من صيدلي ١٣ (MTP13) — MORE XA13®</p>
+            <p>نادي الصيدلة • كلية الصيدلة • جامعة الأميرة نورة بنت عبدالرحمن</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. تأثير الإمالة ثلاثي الأبعاد للبطاقة
+            const leaflet = document.getElementById('interactive-leaflet');
+            const stage = document.getElementById('tilt-stage');
+
+            if (leaflet && stage) {
+                const handleMove = (clientX, clientY) => {
+                    const rect = stage.getBoundingClientRect();
+                    const x = clientX - rect.left;
+                    const y = clientY - rect.top;
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+
+                    const rotateX = ((y - centerY) / centerY) * -8;
+                    const rotateY = ((x - centerX) / centerX) * 8;
+
+                    leaflet.style.animation = 'none';
+                    leaflet.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale(1.02)`;
+                };
+
+                const resetTilt = () => {
+                    leaflet.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1)';
+                    setTimeout(() => {
+                        leaflet.style.animation = 'floatSlow 6s ease-in-out infinite';
+                    }, 250);
+                };
+
+                stage.addEventListener('mousemove', (e) => handleMove(e.clientX, e.clientY));
+                stage.addEventListener('mouseleave', resetTilt);
+                stage.addEventListener('touchmove', (e) => {
+                    if (e.touches.length > 0) handleMove(e.touches[0].clientX, e.touches[0].clientY);
+                }, { passive: true });
+                stage.addEventListener('touchend', resetTilt);
+            }
+
+            // 2. طيّ وفتح أقسام النشرة
+            const triggers = document.querySelectorAll('.accordion-trigger');
+            triggers.forEach((trigger) => {
+                trigger.addEventListener('click', () => {
+                    const content = trigger.nextElementSibling;
+                    const chevron = trigger.querySelector('.chevron');
+                    const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+
+                    trigger.setAttribute('aria-expanded', !isExpanded);
+                    content.classList.toggle('hidden');
+                    chevron.classList.toggle('rotate-180');
+                });
+            });
+
+            document.getElementById('expand-all-btn')?.addEventListener('click', () => {
+                triggers.forEach((trigger) => {
+                    trigger.setAttribute('aria-expanded', 'true');
+                    trigger.nextElementSibling.classList.remove('hidden');
+                    trigger.querySelector('.chevron').classList.add('rotate-180');
+                });
+            });
+
+            document.getElementById('collapse-all-btn')?.addEventListener('click', () => {
+                triggers.forEach((trigger) => {
+                    trigger.setAttribute('aria-expanded', 'false');
+                    trigger.nextElementSibling.classList.add('hidden');
+                    trigger.querySelector('.chevron').classList.remove('rotate-180');
+                });
+            });
+
+            // 3. بطاقة الوصفة التفاعلية ومشاركتها على X
+            let selectedBolus = 'جلسات علمية متخصصة';
+            let selectedEffect = 'زيادة الحماس والفضول (شائع)';
+
+            const nameInput = document.getElementById('user-name');
+            const previewName = document.getElementById('preview-name');
+            const previewBolus = document.getElementById('preview-bolus');
+            const previewEffect = document.getElementById('preview-effect');
+            const tweetBtn = document.getElementById('tweet-btn');
+            const copyBtn = document.getElementById('copy-btn');
+            const copyToast = document.getElementById('copy-toast');
+
+            const buildShareText = () => {
+                const userName = nameInput ? nameInput.value.trim() : '';
+                const headerLine = userName
+                    ? `وصفتي في #أكثر_من_صيدلي13 (${userName}) 💉🧪`
+                    : `وصفتي من تركيبة MORE XA13® في #أكثر_من_صيدلي13 💉🧪`;
+
+                return `${headerLine}\n\n• الجرعة الإضافية: ${selectedBolus}\n• الأثر الجانبي المتوقع: ${selectedEffect}\n\nوش جرعتك اللي بتختارها في #MTP13؟ 👀👇`;
+            };
+
+            const updateTweetLink = () => {
+                if (!tweetBtn) return;
+                const text = encodeURIComponent(buildShareText());
+                tweetBtn.href = `https://x.com/intent/post?text=${text}`;
+            };
+
+            if (nameInput && previewName) {
+                nameInput.addEventListener('input', (e) => {
+                    const val = e.target.value.trim();
+                    previewName.textContent = val || 'صيدلي مستكشف';
+                    updateTweetLink();
+                });
+            }
+
+            const setupChoiceGroup = (selector, onSelect) => {
+                const buttons = document.querySelectorAll(selector);
+                buttons.forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                        buttons.forEach((b) => {
+                            b.classList.remove('bg-white', 'text-black', 'border-white');
+                            b.classList.add('bg-black/40', 'text-zinc-200', 'border-white/15');
+                        });
+
+                        btn.classList.remove('bg-black/40', 'text-zinc-200', 'border-white/15');
+                        btn.classList.add('bg-white', 'text-black', 'border-white');
+
+                        const value = btn.getAttribute('data-value') || '';
+                        onSelect(value);
+                        updateTweetLink();
+                    });
+                });
+            };
+
+            setupChoiceGroup('.bolus-btn', (val) => {
+                selectedBolus = val;
+                if (previewBolus) previewBolus.textContent = val;
+            });
+
+            setupChoiceGroup('.effect-btn', (val) => {
+                selectedEffect = val;
+                if (previewEffect) previewEffect.textContent = val;
+            });
+
+            updateTweetLink();
+
+            if (copyBtn) {
+                copyBtn.addEventListener('click', () => {
+                    const textToCopy = buildShareText();
+                    const tempTextarea = document.createElement('textarea');
+                    tempTextarea.value = textToCopy;
+                    tempTextarea.style.position = 'fixed';
+                    tempTextarea.style.opacity = '0';
+                    document.body.appendChild(tempTextarea);
+                    tempTextarea.select();
+
+                    try {
+                        document.execCommand('copy');
+                        if (copyToast) {
+                            copyToast.classList.remove('hidden');
+                            setTimeout(() => copyToast.classList.add('hidden'), 3500);
+                        }
+                    } catch (err) {
+                        console.error('فشل نسخ النص:', err);
+                    } finally {
+                        document.body.removeChild(tempTextarea);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
